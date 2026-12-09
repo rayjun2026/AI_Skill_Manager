@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SkillManager.Core/SkillManager.Core.csproj" />
+    <Project Path="src/SkillManager.Wpf/SkillManager.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SkillManager.Core.Tests/SkillManager.Core.Tests.csproj" />
+  </Folder>
+</Solution>

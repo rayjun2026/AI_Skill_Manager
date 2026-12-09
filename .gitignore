@@ -1,0 +1,59 @@
+### .NET / C# / WPF Build Artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+artifacts/
+publish/
+app/
+dist/
+*.pdb
+*.log
+
+### NuGet
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+.nuget_cache/
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+### Test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage/
+
+### IDE & Editor
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.[Pp]ublish.xml
+
+### Local AI Coding Agent Skills & Manager Runtime Data
+# 로컬에 설치된 AI 에이전트 스킬 폴더는 프로그램 소스가 아니므로 제외
+.agents/
+.claude/
+.cursor/
+.windsurf/
+.codeium/
+.gemini/
+.codex/
+.ai-skill-manager/
+.ai-skill-manager-sync.json
+
+### OS Generated Files
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store

@@ -1,0 +1,33 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Surfaces -->
+    <SolidColorBrush x:Key="BgBaseBrush" Color="#0F1117"/>
+    <SolidColorBrush x:Key="BgSidebarBrush" Color="#141822"/>
+    <SolidColorBrush x:Key="BgSurfaceBrush" Color="#191E2B"/>
+    <SolidColorBrush x:Key="BgElevatedBrush" Color="#202636"/>
+    <SolidColorBrush x:Key="BgHoverBrush" Color="#262E42"/>
+    <SolidColorBrush x:Key="BgSelectedBrush" Color="#1F3354"/>
+
+    <!-- Borders -->
+    <SolidColorBrush x:Key="BorderSubtleBrush" Color="#262E40"/>
+    <SolidColorBrush x:Key="BorderStrongBrush" Color="#37435C"/>
+
+    <!-- Text (WCAG AA >= 4.5:1 on dark surfaces) -->
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F1F5F9"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#B6C2D6"/>
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#8896AE"/>
+
+    <!-- Brand & Semantic -->
+    <SolidColorBrush x:Key="AccentPrimaryBrush" Color="#3B82F6"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#2563EB"/>
+    <SolidColorBrush x:Key="AccentForegroundBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#34D399"/>
+    <SolidColorBrush x:Key="SuccessSoftBrush" Color="#14332A"/>
+    <SolidColorBrush x:Key="WarningBrush" Color="#FBBF24"/>
+    <SolidColorBrush x:Key="WarningSoftBrush" Color="#332814"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="#F87171"/>
+
+    <!-- Toggle Switch -->
+    <SolidColorBrush x:Key="ToggleOffTrackBrush" Color="#334155"/>
+    <SolidColorBrush x:Key="ToggleThumbBrush" Color="#FFFFFF"/>
+</ResourceDictionary>

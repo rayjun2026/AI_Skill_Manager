@@ -1,0 +1,18 @@
+<Application x:Class="SkillManager.Wpf.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:infra="clr-namespace:SkillManager.Wpf.Infrastructure">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/ColorsDark.xaml"/>
+                <ResourceDictionary Source="Themes/Styles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <infra:BoolToVisibilityConverter x:Key="BoolToVis"/>
+            <infra:NullToVisibilityConverter x:Key="NullToVis"/>
+            <infra:ScopeToLabelConverter x:Key="ScopeToLabel"/>
+            <infra:BytesToSizeConverter x:Key="BytesToSize"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
