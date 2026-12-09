@@ -4,6 +4,7 @@
         xmlns:vm="clr-namespace:SkillManager.Wpf.ViewModels"
         xmlns:controls="clr-namespace:SkillManager.Wpf.Controls"
         Title="AI Skill Manager — 로컬 에이전트 스킬 대시보드"
+        Icon="pack://application:,,,/Assets/app-icon.ico"
         Width="1380" Height="840"
         MinWidth="1040" MinHeight="640"
         WindowStartupLocation="CenterScreen"
@@ -41,13 +42,10 @@
                 <DockPanel Margin="16">
                     <!-- Brand Header -->
                     <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,20">
-                        <Border Width="34" Height="34" CornerRadius="9"
-                                Background="{DynamicResource AccentPrimaryBrush}"
-                                Margin="0,0,10,0">
-                            <Path Data="M12,2 L20,6.5 L20,17.5 L12,22 L4,17.5 L4,6.5 Z M12,7 L16,9.2 L12,11.5 L8,9.2 Z"
-                                  Fill="White" Stretch="Uniform" Width="18" Height="18"
-                                  HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                        </Border>
+                        <Image Source="pack://application:,,,/Assets/app-icon.png"
+                               Width="36" Height="36"
+                               RenderOptions.BitmapScalingMode="HighQuality"
+                               Margin="0,0,10,0"/>
                         <StackPanel VerticalAlignment="Center">
                             <TextBlock Text="AI Skill Manager" FontSize="14.5" FontWeight="Bold"
                                        Foreground="{DynamicResource TextPrimaryBrush}"/>
